@@ -1,0 +1,4 @@
+.apex-login__name {
+	color: var(--primary, #0B2545);
+	font-weight: 600;
+}

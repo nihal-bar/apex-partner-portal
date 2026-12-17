@@ -1,0 +1,16 @@
+<div class="apex-search-button">
+	<a
+		aria-label="${configuration.labelText}"
+		class="btn btn-unstyled d-inline-flex align-items-center"
+		href="${configuration.link}"
+		id="fragment-${fragmentEntryLinkNamespace}-link"
+	>
+		<span style="font-size: ${configuration.iconSize};">
+			[@clay["icon"] symbol="${configuration.iconName}" /]
+		</span>
+
+		[#if configuration.showLabel]
+			<span class="ml-2">${configuration.labelText}</span>
+		[/#if]
+	</a>
+</div>

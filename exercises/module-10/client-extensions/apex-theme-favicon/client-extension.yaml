@@ -1,0 +1,16 @@
+assemble:
+    - from: assets
+      hashify: "*.svg"
+      into: static
+apex-theme-favicon-primary:
+    name: Apex Theme Favicon Primary
+    type: themeFavicon
+    url: primary.*.svg
+apex-theme-favicon-dark:
+    name: Apex Theme Favicon Dark
+    type: themeFavicon
+    url: dark.*.svg
+apex-theme-favicon-light:
+    name: Apex Theme Favicon Light
+    type: themeFavicon
+    url: light.*.svg

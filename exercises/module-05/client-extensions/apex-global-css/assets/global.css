@@ -1,0 +1,19 @@
+/* Apex Partner Portal - global styles.
+   Deployed in Module 5 (last exercise) and changed again in Module 10.
+   The [data-name] selectors work because you renamed containers in the
+   page editor's Browser panel (naming adds a data-name attribute). */
+
+/* Bold, brand-coloured header navigation */
+[data-name="Header Navigation"] .nav-link {
+	color: #0B2545;
+	font-weight: 700;
+}
+
+[data-name="Header Navigation"] .nav-link:hover {
+	color: #F28C28;
+}
+
+/* Thin orange accent under the header */
+[data-name="Page Header"] {
+	border-bottom: 3px solid #F28C28;
+}

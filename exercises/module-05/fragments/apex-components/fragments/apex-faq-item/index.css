@@ -1,0 +1,14 @@
+.apex-faq-item {
+	border-bottom: 1px solid #E5E9F0;
+	padding: 1rem 0;
+}
+
+.apex-faq-item__question {
+	color: var(--primary, #0B2545);
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.apex-faq-item__answer {
+	margin-top: 0.75rem;
+}

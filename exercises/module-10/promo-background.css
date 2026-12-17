@@ -1,0 +1,9 @@
+
+/* Module 10 exercise: recolour the Quick Actions section on Home.
+   1. In the page editor, select the "Quick Actions" container,
+      open Advanced > CSS Classes and add: apex-quick-actions-bg
+   2. Append this rule to client-extensions/apex-global-css/assets/global.css
+   3. Redeploy the client extension. */
+.lfr-layout-structure-item-container.apex-quick-actions-bg {
+	background-color: #FFF4EA;
+}

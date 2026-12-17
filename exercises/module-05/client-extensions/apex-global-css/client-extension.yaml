@@ -1,0 +1,7 @@
+assemble:
+    - from: assets
+      into: static
+apex-global-css:
+    name: Apex Global CSS
+    type: globalCSS
+    url: global.css

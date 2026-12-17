@@ -1,0 +1,10 @@
+[
+	{"name": "Austria", "viewableBy": "Anyone"},
+	{"name": "Czechia", "viewableBy": "Anyone"},
+	{"name": "Italy", "viewableBy": "Anyone"},
+	{"name": "Poland", "viewableBy": "Anyone"},
+	{"name": "Slovakia", "viewableBy": "Anyone"},
+	{"name": "Slovenia", "viewableBy": "Anyone"},
+	{"name": "Romania", "viewableBy": "Anyone"},
+	{"name": "Croatia", "viewableBy": "Anyone"}
+]

@@ -1,0 +1,6 @@
+.apex-gradient-container {
+	background: linear-gradient(135deg, #0B2545 0%, #1F4E79 100%);
+	border-radius: 16px;
+	color: #FFFFFF;
+	padding: 3rem 2rem;
+}

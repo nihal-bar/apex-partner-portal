@@ -1,0 +1,26 @@
+[
+	{
+		"externalReferenceCode": "depot-vienna",
+		"title": "Vienna",
+		"city": "Vienna",
+		"address": "Hafenstrasse 12, 1020 Wien, Austria",
+		"managerEmail": "vienna.depot@apexlogistics.com",
+		"operatingHours": "Mon-Fri 06:00-20:00, Sat 07:00-12:00"
+	},
+	{
+		"externalReferenceCode": "depot-prague",
+		"title": "Prague",
+		"city": "Prague",
+		"address": "Logisticka 8, 190 00 Praha 9, Czechia",
+		"managerEmail": "prague.depot@apexlogistics.com",
+		"operatingHours": "Mon-Fri 06:00-19:00"
+	},
+	{
+		"externalReferenceCode": "depot-milan",
+		"title": "Milan",
+		"city": "Milan",
+		"address": "Via dei Trasporti 21, 20138 Milano, Italy",
+		"managerEmail": "milan.depot@apexlogistics.com",
+		"operatingHours": "Mon-Sat 05:00-21:00"
+	}
+]

@@ -1,0 +1,11 @@
+<div class="apex-login d-flex align-items-center">
+	[#if themeDisplay.isSignedIn()]
+		<span class="apex-login__name mr-3">
+			[@clay["icon"] symbol="user" /]
+			${themeDisplay.getUser().getFirstName()}
+		</span>
+		<a class="btn btn-sm btn-outline-primary" href="${themeDisplay.getURLSignOut()}">Sign out</a>
+	[#else]
+		<a class="btn btn-sm btn-primary" href="${themeDisplay.getURLSignIn()}">Sign in</a>
+	[/#if]
+</div>

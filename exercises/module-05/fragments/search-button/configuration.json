@@ -1,0 +1,53 @@
+{
+  "fieldSets": [
+    {
+      "fields": [
+        {
+          "name": "iconName",
+          "label": "Icon name (Clay icon)",
+          "type": "text",
+          "dataType": "string",
+          "defaultValue": "search"
+        },
+        {
+          "name": "iconSize",
+          "label": "Icon size",
+          "type": "select",
+          "dataType": "string",
+          "defaultValue": "1.25rem",
+          "typeOptions": {
+            "validValues": [
+              { "value": "1rem" },
+              { "value": "1.25rem" },
+              { "value": "1.5rem" },
+              { "value": "2rem" }
+            ]
+          }
+        },
+        {
+          "name": "link",
+          "label": "Link",
+          "type": "url"
+        },
+        {
+          "name": "showLabel",
+          "label": "Show label",
+          "type": "checkbox",
+          "defaultValue": false
+        },
+        {
+          "name": "labelText",
+          "label": "Label",
+          "type": "text",
+          "dataType": "string",
+          "defaultValue": "Search",
+          "typeOptions": {
+            "dependency": {
+              "showLabel": { "type": "equal", "value": "true" }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

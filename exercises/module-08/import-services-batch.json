@@ -1,0 +1,87 @@
+[
+	{
+		"active": true,
+		"catalogId": "{catalog-id}",
+		"externalReferenceCode": "APX-SVC-SAMEDAY",
+		"name": {"en_US": "Same-Day Courier"},
+		"shortDescription": {"en_US": "Collection and delivery on the same business day within 150 km."},
+		"description": {"en_US": "Dedicated van collection within two hours of booking and delivery the same day for urgent parcels and small pallets."},
+		"productStatus": 0,
+		"productType": "simple",
+		"productSpecifications": [
+			{"specificationKey": "transit-time", "priority": 10, "value": {"en_US": "Same day"}},
+			{"specificationKey": "max-weight", "priority": 20, "value": {"en_US": "300 kg"}}
+		],
+		"skus": [
+			{"sku": "APX-SAMEDAY-01", "externalReferenceCode": "APX-SAMEDAY-01", "cost": 60, "price": 95, "published": true, "purchasable": true}
+		]
+	},
+	{
+		"active": true,
+		"catalogId": "{catalog-id}",
+		"externalReferenceCode": "APX-SVC-LTL",
+		"name": {"en_US": "LTL Groupage"},
+		"shortDescription": {"en_US": "Share truck space for 1 to 6 pallets across our European network."},
+		"description": {"en_US": "Less-than-truckload groupage with scheduled departures from every Apex depot and tracking at pallet level."},
+		"productStatus": 0,
+		"productType": "simple",
+		"productSpecifications": [
+			{"specificationKey": "transit-time", "priority": 10, "value": {"en_US": "2-4 days"}},
+			{"specificationKey": "max-weight", "priority": 20, "value": {"en_US": "6,000 kg"}}
+		],
+		"skus": [
+			{"sku": "APX-LTL-01", "externalReferenceCode": "APX-LTL-01", "cost": 90, "price": 140, "published": true, "purchasable": true}
+		]
+	},
+	{
+		"active": true,
+		"catalogId": "{catalog-id}",
+		"externalReferenceCode": "APX-SVC-FTL",
+		"name": {"en_US": "Full Truck Load"},
+		"shortDescription": {"en_US": "A dedicated 13.6 m trailer for your shipment, door to door."},
+		"description": {"en_US": "Full truck load transport with a dedicated driver, direct routing and live GPS tracking."},
+		"productStatus": 0,
+		"productType": "simple",
+		"productSpecifications": [
+			{"specificationKey": "transit-time", "priority": 10, "value": {"en_US": "1-3 days"}},
+			{"specificationKey": "max-weight", "priority": 20, "value": {"en_US": "24,000 kg"}}
+		],
+		"skus": [
+			{"sku": "APX-FTL-01", "externalReferenceCode": "APX-FTL-01", "cost": 900, "price": 1350, "published": true, "purchasable": true}
+		]
+	},
+	{
+		"active": true,
+		"catalogId": "{catalog-id}",
+		"externalReferenceCode": "APX-SVC-BONDED",
+		"name": {"en_US": "Bonded Warehouse Storage"},
+		"shortDescription": {"en_US": "Store non-EU goods with customs duties suspended until release."},
+		"description": {"en_US": "Customs-approved storage at Rotterdam and Hamburg with weekly stock reports and release on demand."},
+		"productStatus": 0,
+		"productType": "simple",
+		"productSpecifications": [
+			{"specificationKey": "transit-time", "priority": 10, "value": {"en_US": "Storage"}},
+			{"specificationKey": "max-weight", "priority": 20, "value": {"en_US": "1,000 kg per pallet"}}
+		],
+		"skus": [
+			{"sku": "APX-BONDED-01", "externalReferenceCode": "APX-BONDED-01", "cost": 8, "price": 14, "published": true, "purchasable": true}
+		]
+	},
+	{
+		"active": true,
+		"catalogId": "{catalog-id}",
+		"externalReferenceCode": "APX-SVC-RETURNS",
+		"name": {"en_US": "Returns Handling"},
+		"shortDescription": {"en_US": "Collect, inspect and consolidate customer returns."},
+		"description": {"en_US": "Reverse logistics with collection from end customers, inspection at the depot and weekly consolidated delivery back to you."},
+		"productStatus": 0,
+		"productType": "simple",
+		"productSpecifications": [
+			{"specificationKey": "transit-time", "priority": 10, "value": {"en_US": "3-5 days"}},
+			{"specificationKey": "max-weight", "priority": 20, "value": {"en_US": "31.5 kg per parcel"}}
+		],
+		"skus": [
+			{"sku": "APX-RETURNS-01", "externalReferenceCode": "APX-RETURNS-01", "cost": 5, "price": 9, "published": true, "purchasable": true}
+		]
+	}
+]

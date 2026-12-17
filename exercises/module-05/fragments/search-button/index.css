@@ -1,0 +1,9 @@
+.apex-search-button .btn {
+	color: var(--primary, #0B2545);
+	padding: 0.25rem 0.5rem;
+}
+
+.apex-search-button .btn:hover,
+.apex-search-button .btn:focus {
+	color: var(--brand-color-1, #F28C28);
+}

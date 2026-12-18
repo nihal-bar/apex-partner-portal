@@ -4,6 +4,15 @@ Complete documentation for Liferay Workspace can be found
 [here](https://learn.liferay.com/w/dxp/development/tooling/liferay-workspace).
 
 ## Folder Structure
+Run with Blade : 
+```ps1
+blade server init
+```
+
+Run without Blade :
+```ps1
+\gradlew.bat initBundle
+```
 
 ```
 my-project
